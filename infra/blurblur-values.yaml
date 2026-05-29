@@ -1,0 +1,8 @@
+appName: blurblur
+subRoutes: []
+debug:
+  domains: []
+develop:
+  domains: []
+main:
+  domains: []
